@@ -8,7 +8,7 @@ The main page is a map of the Northern European price areas for the last week an
 
 ## Backtest
 
-186 days from 1 March to 10 October 2026. Mean absolute error per hour, compared with using the same hour yesterday. The rules were fixed before the test ([RULES.md](RULES.md)).
+186 days from 1 March to 10 October 2026. Mean absolute error per hour, compared with using the same hour yesterday. Rules: [RULES.md](RULES.md).
 
 | Cable | Model | Same hour yesterday | Better by | p (Holm) |
 |---|---:|---:|---:|---:|

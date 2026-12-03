@@ -170,7 +170,7 @@ def backtest_tab():
             "It is closer on most cables, but on the others the gain is too small to rule out luck after correcting for six tests.")
     return (card("Backtest, 1 Mar – 10 Oct 2026, mean absolute error per hour", f"<p>{lead}</p>" + table(t, num=t.columns[1:7]),
                  "Days where the price and wind backtests exist. Tuning days (every 7th) are left out. Diebold-Mariano on daily "
-                 "errors with Newey-West (7 lags), Holm over the six cables, p < 0.05. Rules written before any result: RULES.md.")
+                 "errors with Newey-West (7 lags), Holm over the six cables, p < 0.05. Rules: RULES.md.")
             + card("Error per cable", to_html(fig, 340))
             + card("Measured flow against the auction flow (shown, not forecast)", table(m, num=m.columns[1:]),
                    "ENTSO-E physical flows minus scheduled day-ahead flows, same days. Plus: more flowed out of DK1 than the auction set."))
