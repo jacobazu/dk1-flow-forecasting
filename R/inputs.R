@@ -5,8 +5,9 @@ library(tidyr)
 library(readr)
 library(lubridate)
 
-price_repo <- Sys.getenv("PRICE_REPO", "https://raw.githubusercontent.com/jacobazu/dk1-price-forecasting/master/")
-wind_repo  <- Sys.getenv("WIND_REPO", "https://raw.githubusercontent.com/jacobazu/dk1-renewables-forecasting/main/")
+slash <- \(x) sub("/*$", "/", x)   # an override works with or without the last /
+price_repo <- slash(Sys.getenv("PRICE_REPO", "https://codeberg.org/jacobazu/dk1-price-forecasting/raw/branch/master/"))
+wind_repo  <- slash(Sys.getenv("WIND_REPO", "https://codeberg.org/jacobazu/dk1-renewables-forecasting/raw/branch/main/"))
 cables     <- c("DK1-DE", "DK1-NL", "DK1-GB", "DK1-NO2", "DK1-SE3", "DK1-DK2")
 zones      <- c("DK1", "DE", "NL", "NO2", "SE3", "DK2")
 
