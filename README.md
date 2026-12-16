@@ -23,7 +23,7 @@ Only Germany is clearly better than yesterday's flow. Britain, Norway and the Ne
 
 ## Method
 
-One lasso regression per cable, refit every month on earlier days only. Inputs are what is known before noon the day before: my DK1 price forecast ([dk1-price-forecasting](https://codeberg.org/jacobazu/dk1-price-forecasting)), my wind and solar forecasts ([dk1-renewables-forecasting](https://codeberg.org/jacobazu/dk1-renewables-forecasting)), today's prices in DK1 and its neighbours, the cable's flow today and a week ago, and the calendar. Diebold-Mariano test with Holm correction over the six cables.
+One lasso regression per cable, refit every month on earlier days only. Inputs are what is known before noon the day before: my DK1 price forecast ([dk1-price-forecasting](https://github.com/jacobazu/dk1-price-forecasting)), my wind and solar forecasts ([dk1-renewables-forecasting](https://github.com/jacobazu/dk1-renewables-forecasting)), today's prices in DK1 and its neighbours, the cable's flow today and a week ago, and the calendar. Diebold-Mariano test with Holm correction over the six cables.
 
 ## Track record
 
